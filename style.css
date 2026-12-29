@@ -216,7 +216,7 @@ h1 {
     text-align: center;
 }
 
-@media (min-width: 1500px) {
+@media (min-width: 1200px) {
     :root {
         font-size: clamp(14px, 1.05vw, 24px);
     }
