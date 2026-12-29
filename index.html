@@ -3,9 +3,79 @@
     <head>
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="theme-color" content="#ffffff" />
         <title>sespure.boutme</title>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+        <link rel="stylesheet" href="style.css" />
     </head>
     <body>
-        <h1>so hi this is site about me</h1>
+        <div class="site-frame">
+            <div class="ticker" aria-label="Welcome! I like it in here. Hope you enjoy. Maybe one time.">
+                <div class="ticker__track" aria-hidden="true">
+                    <span>WELCOME! ★★ I LIKE IT IN HERE ★★★ HOPE YOU ENJOY ★ MAYBE ONE TIME ★★★&nbsp;</span>
+                    <span>WELCOME! ★★ I LIKE IT IN HERE ★★★ HOPE YOU ENJOY ★ MAYBE ONE TIME ★★★&nbsp;</span>
+                </div>
+            </div>
+
+            <main class="main-panel">
+                <section class="about" aria-labelledby="about-title">
+                    <h1 id="about-title">about me</h1>
+
+                    <div class="about__layout">
+                        <aside class="profile" aria-label="Profile and social links">
+                            <div class="avatar" tabindex="0" aria-label="Animated portrait; hover or focus to play">
+                                <img class="avatar__still" src="images/main_ava-still.png" alt="Andrii's illustrated avatar" />
+                                <img class="avatar__animated" src="images/main_ava.GIF" alt="" aria-hidden="true" />
+                            </div>
+
+                            <nav class="social-links" aria-label="Social links">
+                                <a href="#">SITE</a>
+                                <a href="#">GITHUB</a>
+                                <a href="#">INSTAGRAM</a>
+                                <a href="#">PINTEREST</a>
+                                <a href="#">TELEGRAM CHANNEL</a>
+                                <a href="#">APPLE MUSIC</a>
+                                <a href="#">WHA???</a>
+                            </nav>
+                        </aside>
+
+                        <div class="bio">
+                            <div class="bio__facts">
+                                <p>NAME: ANDRII<br />AGE: 18<br />LOCATION: UA<br />OCCUPATION: PROGRAMMING, DESIGN</p>
+                            </div>
+
+                            <p class="bio__intro">hi, i'm andrii, an ios developer (in progress). i also love design, that's why this site exists. i wanna try to create some vibe place where i can write about myself, and show what i love and what i created. i also love old tech and design from 90s-00s (windows 95-xp, web 2.0)</p>
+
+                            <section class="bio__section" aria-label="Skills">
+                                <p>&lt;skills&gt;<br />&lt;software<br />photoshop, pixelmator pro, illustrator, xcode, zed, final cut pro &gt;<br />&lt;coding languages<br />swift &gt;<br />&lt;learning<br />motion, figma &gt;</p>
+                            </section>
+
+                            <section class="bio__section" aria-label="Education">
+                                <p>&lt;education<br />bsc in software engineering<br />september 2025 - present<br />Uzhhorod National University # Uzhhorod, Ukraine &gt;</p>
+                            </section>
+
+                            <section class="bio__section" aria-label="Projects">
+                                <p>&lt;projects&gt;</p>
+                                <div class="project-links">
+                                    <a href="#">remoteios</a>
+                                    <a href="#">myfirstapp</a>
+                                    <a href="#">youtube-ambilight for safari</a>
+                                </div>
+                            </section>
+                        </div>
+                    </div>
+                </section>
+
+                <p class="copyright">©2026</p>
+            </main>
+
+            <aside class="collage" aria-label="Silver collage">
+                <img src="images/cute%20white%20silver%20collage.png" alt="" />
+            </aside>
+
+            <footer class="site-footer">&lt;/ //-- MORE INFO COMING SOON --/&gt;</footer>
+        </div>
     </body>
 </html>
