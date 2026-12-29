@@ -212,9 +212,58 @@ h1 {
 }
 
 @media (min-width: 1500px) {
+    :root {
+        font-size: clamp(14px, 1.05vw, 19px);
+    }
+
+    .site-frame {
+        grid-template-columns: minmax(0, 1fr) clamp(200px, 14.4vw, 290px);
+        grid-template-rows: clamp(34px, 2.1vw, 42px) minmax(0, 1fr) 38px;
+    }
+
     .main-panel {
-        padding-right: max(55px, calc((100% - 1020px) / 2));
-        padding-left: max(55px, calc((100% - 1020px) / 2));
+        padding: 24px clamp(64px, 5.2vw, 110px) 12px;
+    }
+
+    h1 {
+        margin-bottom: 32px;
+        font-size: clamp(48px, 3.8vw, 70px);
+    }
+
+    .about__layout {
+        grid-template-columns: minmax(280px, 31%) minmax(0, 1fr);
+        gap: clamp(70px, 5.4vw, 110px);
+    }
+
+    .bio {
+        max-width: 850px;
+        font-size: clamp(15px, 1.1vw, 20px);
+    }
+
+    .bio__intro {
+        margin-top: 1.65em !important;
+    }
+
+    .bio__section,
+    .bio__section + .bio__section {
+        margin-top: 1.5em;
+    }
+
+    .social-links,
+    .copyright {
+        font-size: clamp(13px, 0.9vw, 16px);
+    }
+
+    .social-links {
+        margin-top: 22px;
+    }
+
+    .site-footer {
+        font-size: clamp(13px, 0.9vw, 16px);
+    }
+
+    .ticker {
+        font-size: clamp(13px, 0.9vw, 17px);
     }
 }
 
