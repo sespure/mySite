@@ -68,7 +68,12 @@ a:focus-visible {
     width: max-content;
     min-height: 100%;
     align-items: center;
-    animation: ticker-scroll 34s linear infinite;
+    animation: ticker-scroll 60s linear infinite;
+}
+
+.ticker__group {
+    display: flex;
+    flex: none;
 }
 
 .ticker__track span {
@@ -269,6 +274,10 @@ h1 {
 
     .ticker {
         font-size: clamp(14px, 0.9vw, 20px);
+    }
+
+    .ticker__track {
+        animation-duration: clamp(65s, 3.5vw, 80s);
     }
 }
 
