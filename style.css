@@ -128,13 +128,18 @@ h1 {
     object-fit: cover;
 }
 
-.avatar__animated {
+.avatar::after {
+    position: absolute;
+    inset: 0;
     opacity: 0;
+    pointer-events: none;
     transition: opacity 120ms linear;
+    content: "";
 }
 
-.avatar:hover .avatar__animated,
-.avatar:focus .avatar__animated {
+.avatar:hover::after,
+.avatar:focus::after {
+    background: url("images/main_ava-loop.GIF") center / cover no-repeat;
     opacity: 1;
 }
 
