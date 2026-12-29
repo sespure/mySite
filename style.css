@@ -1,6 +1,6 @@
 @font-face {
     font-family: "W95FA";
-    src: url("fonts/W95FA-Regular.woff2") format("woff2");
+    src: url("fonts/w95fa/webfonts/w95fa.woff2") format("woff2");
     font-style: normal;
     font-weight: 400;
     font-display: swap;
@@ -8,7 +8,7 @@
 
 @font-face {
     font-family: "W95FA";
-    src: url("fonts/W95FA-Bold.woff2") format("woff2");
+    src: url("fonts/w95fa/webfonts/w95fa-bold.woff2") format("woff2");
     font-style: normal;
     font-weight: 700;
     font-display: swap;
